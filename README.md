@@ -5,6 +5,10 @@ This is my first AI project where I trained a small language model on finance da
 ## What this project does
 - Answers basic finance questions
 - Example: What is stock market?
+## 🤖 Live Model
+
+You can access my trained model here:
+https://huggingface.co/ayushiisaiinii/finance-llm-project
 
 ## Example Output
 
